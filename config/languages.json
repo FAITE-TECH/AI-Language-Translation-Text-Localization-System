@@ -1,0 +1,18 @@
+{
+  "supported_languages": {
+    "en": "English",
+    "en-US": "English (US)",
+    "en-GB": "English (UK)",
+    "es": "Spanish",
+    "fr": "French",
+    "de": "German",
+    "pt": "Portuguese",
+    "pt-BR": "Portuguese (Brazil)",
+    "pt-PT": "Portuguese (Portugal)",
+    "zh": "Chinese",
+    "ja": "Japanese",
+    "hi": "Hindi",
+    "ar": "Arabic",
+    "ta": "Tamil"
+  }
+}
